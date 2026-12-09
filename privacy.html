@@ -37,7 +37,7 @@
   </nav>
 
   <h1>Privacy Policy</h1>
-  <p class="meta">App: Don't Spiral &mdash; Effective date: March 16, 2026</p>
+  <p class="meta">App: Don't Spiral - Effective date: December 8, 2026</p>
 
   <h2>1. What data we collect</h2>
   <ul>
@@ -74,10 +74,10 @@
   </ul>
   <p>
     <strong>Health data is never sold, shared with third parties, or used for advertising.</strong>
-    It is processed exclusively to provide the Don't Spiral service. Health data sent to the Anthropic
-    Claude API for response generation is subject to Anthropic's
-    <a href="https://privacy.claude.com/en/collections/10663361-commercial-customers" target="_blank" rel="noopener">zero-retention policy</a>
-    and is never used to train AI models.
+    It is processed exclusively to provide the Don't Spiral service. Conversation text sent to our
+    paid commercial AI providers (Google Gemini API Paid Services and Anthropic Commercial API) is
+    never used to train AI models and is subject only to each provider's short-term safety and abuse
+    monitoring retention (see Section 4 below).
   </p>
 
   <h2>3. How data is stored</h2>
@@ -89,17 +89,28 @@
 
   <h2>4. AI processing</h2>
   <p>
-    When you send a message, the conversation text is transmitted through our servers to the
-    <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>
-    Claude API to generate a supportive response. Only the conversation text is sent &mdash;
-    no personal identifiers (email, name, account ID) are included in AI requests.
+    When you send a message, the conversation text is transmitted through our servers to our paid
+    commercial AI service providers to generate supportive responses, optional life-fact extraction,
+    and session insights. Only the conversation text and optional personal context are sent: no
+    account identifiers (email address or account ID) are included in AI requests.
   </p>
-  <p>
-    Anthropic operates a <strong>zero-retention policy</strong> for API data: your messages are
-    not stored by Anthropic after processing and are <strong>never used to train AI models</strong>.
-    Learn more about
-    <a href="https://privacy.claude.com/en/collections/10663361-commercial-customers" target="_blank" rel="noopener">Anthropic's commercial data practices</a>.
-  </p>
+  <ul>
+    <li>
+      <strong>Google (Gemini API, Paid Services)</strong>: under Google's Paid Services terms,
+      prompts, contextual information, and responses are <strong>never used to train or improve
+      Google's AI models</strong>. Google retains prompts and outputs for up to <strong>55
+      days</strong> strictly for abuse monitoring, safety, and policy enforcement. Learn more in the
+      <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Additional Terms of Service</a>.
+    </li>
+    <li>
+      <strong>Anthropic (Claude Commercial API)</strong>: under Anthropic's commercial terms,
+      inputs and outputs are <strong>never used to train AI models</strong>. Under standard
+      commercial API retention, Anthropic retains inputs and outputs for up to <strong>30
+      days</strong> strictly for trust, safety, and abuse monitoring before automatic deletion.
+      Learn more about
+      <a href="https://privacy.claude.com/en/collections/10663361-commercial-customers" target="_blank" rel="noopener">Anthropic's commercial data practices</a>.
+    </li>
+  </ul>
 
   <h2>5. No selling, sharing, or advertising</h2>
   <p>
